@@ -1,0 +1,24 @@
+# dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# env
+.env
+server/.env
+client/.env
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# uploads
+server/uploads/
+
+# build
+client/dist/
+
+# OS
+.DS_Store
+Thumbs.db
